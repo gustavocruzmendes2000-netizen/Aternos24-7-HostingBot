@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "survivalworld-dRNF.aternos.me",
-    "port": 44019,
+    "ip": " GuardaChuva.aternos.me:19371",
+    "port": 19371,
     "version": "",
     "try-creative": false
   },
